@@ -7,7 +7,7 @@
 	(title_block
 		(title "wafer.space Main Board")
 		(date "2025-02-11")
-		(rev "1.0.1")
+		(rev "1.0.2")
 		(company "Psychogenic Technologies")
 		(comment 1 "(C) 2025 Pat Deegan")
 		(comment 2 "(C) 2026 Leo Moser")
@@ -6494,6 +6494,17 @@
 		)
 		(uuid "796fb7e5-6dc7-4618-93ed-eb1b34d40fe7")
 	)
+	(text "In later revisions, the FPGA user clock comes from the FPGA I/Os.\nA lower IO number is better, as it is closer to the GBUF.\nConnect fpga_pad[0] and upwards to RP2040."
+		(exclude_from_sim no)
+		(at 205.74 178.562 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7fad649a-00ea-4ef8-b12b-5d046c0a0d97")
+	)
 	(text "Power"
 		(exclude_from_sim no)
 		(at 93.98 24.13 0)
@@ -6951,20 +6962,8 @@
 		(uuid "f7498aea-f632-4a28-9e6b-a648f9b0f2f8")
 	)
 	(no_connect
-		(at 293.37 139.7)
-		(uuid "00188a32-d0bb-4d8d-a597-039e567941ac")
-	)
-	(no_connect
 		(at 293.37 132.08)
 		(uuid "05e14a99-6ec1-4845-a131-b99edc1c1b15")
-	)
-	(no_connect
-		(at 293.37 137.16)
-		(uuid "3f09b34c-51cb-44ce-83d1-33e44c8d31c0")
-	)
-	(no_connect
-		(at 293.37 134.62)
-		(uuid "5501585c-93b3-434a-a405-687b9181045d")
 	)
 	(no_connect
 		(at 293.37 114.3)
@@ -6995,20 +6994,8 @@
 		(uuid "cd19e7bd-8995-44c5-b836-66dc7b3b6389")
 	)
 	(no_connect
-		(at 293.37 147.32)
-		(uuid "d1350e5a-8249-4d3e-8178-4e9b723a25c8")
-	)
-	(no_connect
 		(at 293.37 124.46)
 		(uuid "f456b8ff-d7a4-4b40-ba93-69359f45f755")
-	)
-	(no_connect
-		(at 293.37 144.78)
-		(uuid "f6e58362-7804-46f3-ad82-dab0413fca74")
-	)
-	(no_connect
-		(at 293.37 142.24)
-		(uuid "f70ee9b3-2c17-4207-8759-7055a306f420")
 	)
 	(no_connect
 		(at 124.46 68.58)
@@ -11514,6 +11501,16 @@
 		)
 		(uuid "968a1247-252b-45e7-8ed4-19a7ff409c83")
 	)
+	(label "fpga_pad[5]"
+		(at 293.37 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98cb2561-455f-4ad1-9c3f-623db4952782")
+	)
 	(label "fpga_pad[25]"
 		(at 119.38 185.42 180)
 		(effects
@@ -11814,6 +11811,16 @@
 		)
 		(uuid "d0645f83-5429-4518-9120-a863048b32d9")
 	)
+	(label "fpga_pad[3]"
+		(at 293.37 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2529e8a-0bd6-49a5-8f8b-dc4b1008d6cf")
+	)
 	(label "fpga_pad[16]"
 		(at 237.49 213.36 180)
 		(effects
@@ -11863,6 +11870,16 @@
 			(justify right bottom)
 		)
 		(uuid "d91526eb-58a8-445f-aef8-bde4c819f1a1")
+	)
+	(label "fpga_pad[4]"
+		(at 293.37 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9a68ed6-3a61-4c7f-a314-2d112f9a59bb")
 	)
 	(label "fpga_pad[5]"
 		(at 162.56 127 0)
@@ -11924,6 +11941,16 @@
 		)
 		(uuid "ed12c7f6-8a50-403c-b922-8770e003a7a4")
 	)
+	(label "fpga_pad[2]"
+		(at 293.37 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "edab5c0c-a966-4c43-b4ba-b954f0d683ad")
+	)
 	(label "fpga_pad[6]"
 		(at 119.38 127 180)
 		(effects
@@ -11933,6 +11960,16 @@
 			(justify right bottom)
 		)
 		(uuid "edc7bc75-2a5a-4fc0-aa48-65017c3b60cd")
+	)
+	(label "fpga_pad[0]"
+		(at 293.37 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee510bda-52f3-4bdc-a939-4a93ce1ec58f")
 	)
 	(label "GPIO28"
 		(at 384.81 116.84 180)
@@ -11963,6 +12000,16 @@
 			(justify right bottom)
 		)
 		(uuid "ef21e08b-ed26-4e4a-9315-e3e08178a311")
+	)
+	(label "fpga_pad[1]"
+		(at 293.37 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5b533bb-d7cc-49fd-9a62-54afb300c0c2")
 	)
 	(label "fpga_pad[45]"
 		(at 162.56 180.34 0)
